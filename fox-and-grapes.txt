@@ -1,0 +1,13 @@
+Summary:
+- Added a new story file fox-and-grapes.txt
+
+Details:
+- Implemented the story content based on Aesop's fable
+- Followed existing project structure and naming conventions
+
+Testing:
+- Verified file presence and content locally
+- No existing files modified
+
+Notes:
+- This PR adds content only; no functional changes
